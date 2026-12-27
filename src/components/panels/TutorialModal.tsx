@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   ChevronLeft,
   ChevronRight,
@@ -102,18 +102,24 @@ export const TutorialModal: React.FC<TutorialModalProps> = ({
   onOpenSettings,
 }) => {
   const [step, setStep] = useState(0);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+
+  // Reset to step 1 only when the modal opens (not on every parent timer tick!)
+  useEffect(() => {
+    if (open) setStep(0);
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
-    setStep(0);
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'ArrowRight') setStep((s) => Math.min(SLIDES.length - 1, s + 1));
       else if (e.key === 'ArrowLeft') setStep((s) => Math.max(0, s - 1));
-      else if (e.key === 'Escape') onClose();
+      else if (e.key === 'Escape') onCloseRef.current();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
 
