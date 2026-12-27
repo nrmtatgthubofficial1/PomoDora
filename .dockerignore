@@ -1,0 +1,15 @@
+node_modules
+dist
+.git
+.github
+server/data
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Launch-Desktop.bat
+Launch-Desktop.ps1
+launch-desktop.sh
+scripts

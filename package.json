@@ -1,0 +1,50 @@
+{
+  "name": "pomodora",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "author": "NRMT",
+  "license": "UNLICENSED",
+  "description": "PomoDora — Proprietary 4K diorama Pomodoro web, desktop & mobile app with ambient brown noise and real-time multi-user, multi-device adaptive interfaces. Developed by NRMT.",
+  "keywords": [
+    "pomodora",
+    "pomodoro",
+    "focus-timer",
+    "brown-noise",
+    "pwa",
+    "websocket",
+    "4k-wallpapers",
+    "nrmt"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev:client": "vite --host 0.0.0.0",
+    "dev:server": "node server/index.mjs --dev",
+    "dev": "node server/dev.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "check": "node --check server/index.mjs && npm run typecheck && npm run build",
+    "preview": "node server/index.mjs",
+    "start": "node server/index.mjs",
+    "desktop": "powershell -ExecutionPolicy Bypass -File Launch-Desktop.ps1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: pomodora
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4173
+    # Uncomment on a paid Starter+ plan to persist rooms.json across restarts:
+    # disk:
+    #   name: pomodora-data
+    #   mountPath: /app/server/data
+    #   sizeGB: 1

@@ -1,0 +1,33 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 NRMT. All Rights Reserved.
+
+PomoDora ("the Software"), including all source code, user interface designs,
+audio synthesis logic, documentation, original artwork, and associated files,
+is the sole and exclusive property of NRMT.
+
+This Software is NOT open source.
+
+Without prior written permission from NRMT, you may NOT:
+  1. Copy, reproduce, or distribute the Software or any portion of it.
+  2. Modify, adapt, translate, reverse engineer, or create derivative works
+     based on the Software.
+  3. Sublicense, sell, rent, lease, publish, or publicly mirror the source code
+     or compiled bundles of the Software.
+  4. Remove or alter any copyright, developer ("NRMT"), or attribution notices.
+
+Viewing or using an officially hosted deployment of PomoDora grants only a
+limited, revocable, personal right to use the application as intended — it does
+not transfer any ownership or modification rights.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+For permissions or licensing inquiries, contact NRMT.
+
+-------------------------------------------------------------------------------
+Third-Party Asset Notice:
+The 6 Wikimedia Commons 4K landscape photographs located under `public/worlds/`
+are NOT owned by NRMT and remain governed solely by their respective CC0 and
+Creative Commons ShareAlike licenses documented in `public/worlds/CREDITS.md`.
